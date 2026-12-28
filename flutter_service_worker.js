@@ -3,11 +3,11 @@ const MANIFEST = 'flutter-app-manifest';
 const TEMP = 'flutter-temp-cache';
 const CACHE_NAME = 'flutter-app-cache';
 
-const RESOURCES = {"flutter_bootstrap.js": "f23d070ae17cf5cecd10acc1ab550273",
+const RESOURCES = {"flutter_bootstrap.js": "c4185a480feb3ee6522d8f337e4bb6eb",
 "version.json": "4f008fee6b20f231045e08bd27b0917a",
 "index.html": "25e4a0ee76aafa428f9723ce01d83b7f",
 "/": "25e4a0ee76aafa428f9723ce01d83b7f",
-"main.dart.js": "7f556188e81f0d6c5b51ff7556ad56ac",
+"main.dart.js": "9c334951fd6e10850dc80f0677d03f88",
 "flutter.js": "24bc71911b75b5f8135c949e27a2984e",
 "favicon.png": "9cf7962b136b64479f3b49fa5d3e35ba",
 "icons/Icon-192.png": "e26ddcbf0cd6ba084e8a9953210caf3f",
@@ -41,7 +41,7 @@ const RESOURCES = {"flutter_bootstrap.js": "f23d070ae17cf5cecd10acc1ab550273",
 "assets/assets/data/demo.json": "25917d678c7908f762fdcb7a1037ba50",
 "assets/assets/data/hsk.json": "5abecf549362d086b5554cf2de6a4e53",
 "assets/assets/data/hanzi.json": "5217adda15ccb3697af4581e1c65417f",
-"assets/assets/data/recorded.json": "5ad9abd76555499f5d786c7751d59451",
+"assets/assets/data/recorded.json": "21ee318d8eb085f8fff9f033409331d7",
 "canvaskit/skwasm.js": "8060d46e9a4901ca9991edd3a26be4f0",
 "canvaskit/skwasm_heavy.js": "740d43a6b8240ef9e23eed8c48840da4",
 "canvaskit/skwasm.js.symbols": "3a4aadf4e8141f284bd524976b1d6bdc",
