@@ -108420,8 +108420,8 @@ for(q=0;q<=8;++q)r.push(q/8)
 p=A.a([],t.t_)
 for(o=i.length,n=0;n<i.length;i.length===o||(0,A.t)(i),++n){m=i[n]
 p.push(A.h($.n?j:k).dF(m))}e.push(A.iM(l,new A.aH(l,l,l,l,l,new A.mG(B.hl,B.hk,B.e4,p,r,l),l,B.z),B.ce))
-e=A.bQ(A.fi(B.bV,e,B.S,B.aji,l),55,l)
-return A.iU(A.bQ(A.ai(A.a([e,A.bl(new A.jw(A.h($.n?j:k),B.rS,l),1)],f),B.o,B.h,B.i),55+(33+g),l),!0,l)}}
+e=A.bQ(A.fi(B.bV,e,B.S,B.aji,l),33,l)
+return A.iU(A.bQ(A.ai(A.a([e,A.bl(new A.jw(A.h($.n?j:k),B.rS,l),1)],f),B.o,B.h,B.i),33+(33+g),l),!0,l)}}
 A.Vx.prototype={
 v(a9){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a=this,a0=null,a1=4278355143,a2=4286436348,a3=4280032286,a4=4294309367,a5=A.b3(a9,B.aY,t.l).w.a.a<370?74:84,a6=A.aX(34),a7=A.a([new A.bH(0,B.a6,B.x.dF($.n?0.5:0.1),B.ad6,30)],t.V),a8=A.aX(34)
 $.al()
@@ -116504,7 +116504,7 @@ if(b){b=A.bd1(a1)
 break $label0$0}b=A.f(u.h1,A.N(["left",a1.d,"limit",a1.c],k,j))
 break $label0$0}a=A.f("Level and daily goal",B.c)
 o=A.a([B.atm,B.atl,new A.wV(B.Ou,"wordbao Pro",b,new A.ax5(b3),a2),new A.wV(B.aep,a,A.f(a3,A.N(["level",n?"":B.d.ej(o,"HSK","HSK "),"n",l],k,j)),s,a2),new A.wV(B.aew,A.f("Demo \xb7 saved on this device",B.c),A.f(u.b9,B.c),a2,a2)],i)
-j=A.f(u.g9,A.N(["version","0.6.16"],k,j))
+j=A.f(u.g9,A.N(["version","0.6.17"],k,j))
 k=A.f(u.aF,B.c)
 return A.oz(A.a([new A.iJ(b1,new A.ax6(b3),a2),new A.ku(r,"",a2,a2),m,B.cH,new A.ac6(q.a.a>=700,f,a2),new A.dM(g,a2,a2),new A.dm(h,a2,20,a2),new A.dM(p,a2,a2),new A.dm(e,a2,20,a2),B.as,new A.M4(d,a2),new A.dM(c,a2,a2),new A.M4(o,a2),B.c7,A.l(j+"\n"+k,a2,a2,a2,a2,a2,A.W(a2,a2,A.h($.n?4283716696:a5),a2,a2,a2,a2,a2,a2,a2,a2,11,a2,a2,a2,a2,1.6,!0,a2,a2,a2,a2,a2,a2,a2,a2),a2,a2)],i),!1)}}
 A.ax2.prototype={
