@@ -3,11 +3,11 @@ const MANIFEST = 'flutter-app-manifest';
 const TEMP = 'flutter-temp-cache';
 const CACHE_NAME = 'flutter-app-cache';
 
-const RESOURCES = {"flutter_bootstrap.js": "8e0a04ec6403f0c2f2aa8944f8a8834f",
-"version.json": "3af70b90a2f002c84929659bf6d5453d",
+const RESOURCES = {"flutter_bootstrap.js": "641cf4043d556ed4c3493cd0e06da41a",
+"version.json": "9de1492e0040396e2d7a8b2679f0513f",
 "index.html": "1feb115780edbbb87b4119546f493143",
 "/": "1feb115780edbbb87b4119546f493143",
-"main.dart.js": "f57405a817f89eb35264e055c7f2bb84",
+"main.dart.js": "40966ffe0f8569f37a6b864df2db1f67",
 "flutter.js": "24bc71911b75b5f8135c949e27a2984e",
 "favicon.png": "9cf7962b136b64479f3b49fa5d3e35ba",
 "icons/apple-touch-icon.png": "6d447482386bfe60978b0ec27357fa40",
