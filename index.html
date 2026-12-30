@@ -41,7 +41,18 @@
       background: #FFFFFF; transition: opacity .25s ease; z-index: 10; }
     #launch img { width: 88px; height: 88px; border-radius: 20px; }
     #launch.gone { opacity: 0; pointer-events: none; }
+    html.night, html.night body, html.night #launch { background: #000000; }
   </style>
+  <script>
+    // The saved look (Light, Dark or Auto), so a dark app does not flash white while loading.
+    try {
+      var look = JSON.parse(localStorage.getItem('flutter.wordbao.look') || '"light"');
+      if (look === 'dark' || (look === 'system' && matchMedia('(prefers-color-scheme: dark)').matches)) {
+        document.documentElement.classList.add('night');
+        document.querySelector('meta[name="theme-color"]').setAttribute('content', '#000000');
+      }
+    } catch (e) {}
+  </script>
 </head>
 <body>
   <div id="launch"><img src="icons/Icon-192.png" alt="wordbao"></div>
