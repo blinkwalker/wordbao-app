@@ -3,11 +3,11 @@ const MANIFEST = 'flutter-app-manifest';
 const TEMP = 'flutter-temp-cache';
 const CACHE_NAME = 'flutter-app-cache';
 
-const RESOURCES = {"flutter_bootstrap.js": "cb5eb47a20a842fc896adfad6c4d4733",
-"version.json": "e196d6fc0483d15f530f27581ee09b13",
+const RESOURCES = {"flutter_bootstrap.js": "06230eece1fecbbf18b5a52f69e99631",
+"version.json": "87159b20a5fdb99b873ba4622e0d091d",
 "index.html": "1feb115780edbbb87b4119546f493143",
 "/": "1feb115780edbbb87b4119546f493143",
-"main.dart.js": "8405e0ceef5628e5b8db603a844cdb00",
+"main.dart.js": "c1488cfca2ac0fae0ecbf04b355908d1",
 "flutter.js": "24bc71911b75b5f8135c949e27a2984e",
 "favicon.png": "9cf7962b136b64479f3b49fa5d3e35ba",
 "icons/apple-touch-icon.png": "6d447482386bfe60978b0ec27357fa40",
@@ -45,7 +45,7 @@ const RESOURCES = {"flutter_bootstrap.js": "cb5eb47a20a842fc896adfad6c4d4733",
 "assets/assets/data/hsk.json": "5abecf549362d086b5554cf2de6a4e53",
 "assets/assets/data/lexicon.tsv": "3bb8cbb7b4b43c389dea84fbe0926029",
 "assets/assets/data/hanzi.json": "5217adda15ccb3697af4581e1c65417f",
-"assets/assets/data/recorded.json": "8f33a05c6818bbb12c7382a5143c9b01",
+"assets/assets/data/recorded.json": "20059cd1a686bf1e42d7e3455f6320d1",
 "canvaskit/skwasm.js": "8060d46e9a4901ca9991edd3a26be4f0",
 "canvaskit/skwasm_heavy.js": "740d43a6b8240ef9e23eed8c48840da4",
 "canvaskit/skwasm.js.symbols": "3a4aadf4e8141f284bd524976b1d6bdc",
